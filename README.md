@@ -40,3 +40,6 @@ O site se adapta para desktop, tablet e dispositivos móveis.
 git clone https://github.com/alexsandrofelix2607-svg/We-Care-About-Your-Pet.git
 ```
 2. Abra o arquivo index.html no navegador
+
+---
+Feito com ❤️ durante o DevClub
