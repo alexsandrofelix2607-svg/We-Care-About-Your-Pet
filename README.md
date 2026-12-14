@@ -32,8 +32,6 @@ O site se adapta para desktop, tablet e dispositivos móveis.
 1. **Clone o repositório**
 
 ```bash
-git clone https://github.com/alexandrofelix2607-svg/We-Care-About-Your-Pet
-cd We-Care-About-Your-Pet
-
+git clone https://github.com/alexsandrofelix2607-svg/We-Care-About-Your-Pet.git
 ```
 2. Abra o arquivo index.html no navegador
