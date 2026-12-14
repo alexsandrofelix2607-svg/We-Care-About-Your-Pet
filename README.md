@@ -1,6 +1,6 @@
 # Nós Nos Importamos - Com o Seu Pet 🐾
 
-Landing page responsiva para clínica veterinária e pet shop. 
+🐾Landing page responsiva para clínica veterinária e pet shop. 
 Projeto focado em design moderno, boa experiência do usuário e conversão.
 
 ![Preview do Projeto](https://github.com/alexsandrofelix2607-svg/We-Care-About-Your-Pet/blob/main/img/pet.PNG?raw=true)
