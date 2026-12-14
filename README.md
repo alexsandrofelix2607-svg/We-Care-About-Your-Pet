@@ -27,7 +27,13 @@ Este projeto faz parte dos meus estudos de HTML5 e CSS3.
 ## **📱 Responsividade**
 O site se adapta para desktop, tablet e dispositivos móveis.
 
-## **🚀 Como Executar**
-1. Clone o repositório
+## 🚀 Como Executar
+
+1. **Clone o repositório**
+
 ```bash
-git clone https://github.com/alexsandrofelix2607-svg/We-Care-About-Your-Pet
+git clone https://github.com/alexandrofelix2607-svg/We-Care-About-Your-Pet
+cd We-Care-About-Your-Pet
+
+```
+2. Abra o arquivo index.html no navegador
